@@ -92,6 +92,7 @@ define Device/ubnt_ucgfiber
 			   rtl826x-firmware kmod-backlight-pwm ucgfiber-lcd \
 			   mipi-dbi-ubnt-ucgfiber video-support \
 			   uboot-envtools mkf2fs f2fsck resize2fs dumpe2fs sfdisk partx-utils \
+			   kmod-fs-ext4 \
 			   -wpad-basic-mbedtls -kmod-usb3 -kmod-usb-dwc3 -kmod-usb-dwc3-qcom
 endef
 TARGET_DEVICES += ubnt_ucgfiber
